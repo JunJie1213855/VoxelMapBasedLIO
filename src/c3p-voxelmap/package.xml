@@ -1,0 +1,39 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>c3p_voxelmap</name>
+  <version>1.0.0</version>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <depend>rclcpp</depend>
+  <depend>std_srvs</depend>
+  <depend>libopencv-dev</depend>
+  <depend>builtin_interfaces</depend>
+  <depend>std_msgs</depend>
+  <depend>sensor_msgs</depend>
+  <depend>geometry_msgs</depend>
+  <depend>nav_msgs</depend>
+  <depend>visualization_msgs</depend>
+  <depend>tf2</depend>
+  <depend>tf2_ros</depend>
+  <depend>pcl_conversions</depend>
+  <depend>livox_ros_driver2</depend>
+  <depend>eigen</depend>
+  <depend>libpcl-all-dev</depend>
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>ament_index_python</exec_depend>
+  <exec_depend>rviz2</exec_depend>
+  <build_depend>rosidl_default_generators</build_depend>
+  <exec_depend>rosidl_default_runtime</exec_depend>
+  <member_of_group>rosidl_interface_packages</member_of_group>
+  <test_depend>ament_cmake_gtest</test_depend>
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+  <maintainer email="xu.yang@deptrum.com">Xu Yang</maintainer>
+  <author email="xu.yang@deptrum.com">Xu Yang</author>
+  <license>BSD</license>
+  <description>
+   C3P-VoxelMap is a probabilistic voxel mapping method based on VoxelMap,
+   enhancing performance, accuracy, and memory efficiency in LiDAR odometry.
+  </description>
+</package>
